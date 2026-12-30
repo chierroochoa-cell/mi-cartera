@@ -1,0 +1,4 @@
+_web/
+__pycache__/
+*copia*.json
+*.csv

@@ -1,0 +1,4 @@
+{
+ "IE00BYX5MX67": {"nombre": "Fidelity S&P 500 Index Fund P-ACC-EUR", "corto": "S&P 500", "region": "usa", "ret": 7.5, "vol": 15.9, "ter": 0.06, "orden": 0, "yahoo": "0P0001CLDM.F"},
+ "IE00BYX5M476": {"nombre": "Fidelity MSCI Emerging Markets Index Fund P-ACC-EUR", "corto": "Emergentes", "region": "em", "ret": 7.1, "vol": 16.9, "ter": 0.2, "orden": 1, "yahoo": "0P0001CJGK.F"}
+}
